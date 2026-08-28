@@ -49271,5 +49271,12 @@
     "author": "liang",
     "description": "Scientific Markdown translation, reading assistance, and minimal bilingual source synchronization. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "llbbaagg66/parallel-translator"
-  }
+  },
+ {
+   "id": "class-schedule",
+   "name": "Class Schedule",
+   "author": "diemeng7",
+   "description": "A student-friendly timetable plugin for Obsidian: week-based course schedule with odd/even weeks, colours and a bilingual UI (中文/English).",
+   "repo": "diemeng7/Class-Schedule-in-obsidian"
+ }
 ]
